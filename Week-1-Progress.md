@@ -14,12 +14,12 @@ _git, writing test cases and documenting performance against milestones)_
 ## Discussion
 > The overall structure of our code building process consisted of the **Start and End Model**. This was to improve the efficiency within our group as well as provide us enough leeway in case things did not go as planned.
 
-The **Start Group** is handled by the Software Architects they are the main programmers, and will essentially code most of the entire program themselves. Such as implementing the main features of the program.
+The **Start Group** is handled by the Software Architects, as they are the main programmers and will essentially code most of the entire program themselves. Implementing C++ principles into the creation of the program.
 
 The **End Group** involves the Software Writer and Project Manager where we debug and finalise the code, as well as give feedback and suggestions to the Start Group on possible extra features or improvements. This also requires updating the GitHub Repository and making changes to the schedule if needed.
 
 The beauty of this model is that debugging will not take as long as writing the code, which means the **Start Group** can immediately start on the next part of the program after the code is finalised. Essentially, while the **End Group** is updating the documents of our progress and adjusting as needed, the **Start Group** has already progressed into the next part of the program.
 
-Initially we had two Software Writers but have switched to two Software Architects instead, mainly because there is no need for two people to debug code, and so it would be a waste of manpower. Of course the roles are only suggesting our main tasks for the project, we have agreed to help each other in our roles if needed or if one of our members has another commitment to attend to that they cannot participate in a task.
+Initially we had two Software Writers but we have agreed to switch to two Software Architects instead, mainly because there is no need for two people to debug code, and so it would be a waste of manpower. Of course the roles are only suggesting our main tasks for the project, we have agreed to help each other in our roles if needed or if one of our members has another commitment to attend to that they cannot participate in a task.
 
 ### Finalising Plan
