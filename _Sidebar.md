@@ -2,7 +2,7 @@
 * [Home](https://github.com/ENGR101Project3/Team34_AVC_Project/wiki)
 
 # The AVC Project
-Getting Started
+**Getting Started**
 * [Install & Setup](https://github.com/ENGR101Project3/Team34_AVC_Project/wiki)
-* [Test]
-* [Test]
+**Project Progress**
+* [Week 1](https://github.com/ENGR101Project3/Team34_AVC_Project/wiki)
