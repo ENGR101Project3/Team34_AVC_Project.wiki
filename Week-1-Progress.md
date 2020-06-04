@@ -1,4 +1,4 @@
-General Progress in Team Log in more Detail
+_The Team Log in more Detail_
 
 From Tuesday **2**/6 to Friday **5**/6
 ## Assigning Roles
