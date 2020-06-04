@@ -23,4 +23,4 @@ The beauty of this model is that debugging will not take as long as writing the 
 Initially we had two Software Writers but we have agreed to switch to two Software Architects instead, mainly because there is no need for two people to debug code, and so it would be a waste of manpower. Of course the roles are only suggesting our main tasks for the project, we have agreed to help each other in our roles if needed or if one of our members has another commitment to attend to that they cannot participate in a task.
 
 ### Finalising Plan
-The plan is now being finalised, we will begin working on the algorithm for the core on Friday. We will be addressing compatibility issues as well as deciding whether or not to incorporate Mac users as part of our audience
+The plan is now being finalised, we will begin working on the algorithm for the core this Friday. We will be addressing compatibility issues as well as deciding whether or not to incorporate Mac users as part of our audience
