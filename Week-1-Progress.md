@@ -32,8 +32,8 @@ During our meeting on Thursday, we discussed a plan for the logistics of working
 
 1.  Meet via discord to discuss the algorithm for the current section (core/comp/chall). he outcome of this meeting will be a set of comments within the relevant file(s) describing the algorithm in plain english. These comments will remain in the code to serve as the initial documentation in the code (more documentation added along the way). This is to ensure that every member has the same understanding of the direction of our code, so we can all contribute effectively with the same goals in mind. Communication is key!
 
-2.  The software architects, Sam and Naomi, will then work together to code the program guided by the commented algorithm. We will aim for this to be complete by Wednesday each week to give Ellan and Emily enough time to carry out the next step.
+2.  The **Start Group** which includes the software architects, Sam and Naomi, will then work together to code the program guided by the commented algorithm. We will aim for this to be complete by Wednesday each week to give Ellan and Emily enough time to carry out the next step.
 
-3.  The software writer, Ellan, and project manager, Emily, will then work together to debug the code, add/remove anything to ensure the code is efficient, relay any issues back to the group, and finally merge the branch(es) into the main branch once satisfied with the code.
+3.  The **End Group** which includes the  software writer, Ellan, and project manager, Emily, will then work together to debug the code, add/remove anything to ensure the code is efficient, relay any issues back to the group, and finally merge the branch(es) into the main branch once satisfied with the code.
 
 4.  Emily will be responsible for the team log that will be kept and updated throughout the week to keep track of progress and assist with the writing of the weekly report. Ellan will be responsible for the weekly report but we will meet as a group to discuss and finalise the report together.
