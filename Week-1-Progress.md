@@ -27,7 +27,7 @@ Initially we had two Software Writers but we have agreed to switch to two Softwa
 ### Finalising Plan
 The plan is now being finalised, we will begin working on the algorithm for the core this Friday. We will be addressing compatibility issues as well as deciding whether or not to incorporate Mac users as part of our audience
 
-### Plan Going Forward
+## Plan Going Forward
 During our meeting on Thursday, we discussed a plan for the logistics of working on the code together. This is to ensure everyone is on the same page and has an understanding of their own responsibilities throughout the following two weeks. The plan is as follows:
 
 1.  Meet via discord to discuss the algorithm for the current section (core/comp/chall). he outcome of this meeting will be a set of comments within the relevant file(s) describing the algorithm in plain english. These comments will remain in the code to serve as the initial documentation in the code (more documentation added along the way). This is to ensure that every member has the same understanding of the direction of our code, so we can all contribute effectively with the same goals in mind. Communication is key!
