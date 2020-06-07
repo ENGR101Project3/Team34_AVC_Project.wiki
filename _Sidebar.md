@@ -7,3 +7,5 @@
 
 **Project Progress**
 * [Week 1](https://github.com/ENGR101Project3/Team34_AVC_Project/wiki/Week-1-Progress)
+* [Week 2](https://github.com/ENGR101Project3/Team34_AVC_Project/wiki/Week-2)
+
