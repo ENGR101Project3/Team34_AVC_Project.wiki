@@ -53,14 +53,14 @@ Specific Commit | ...
 
 Ellan and Emily met at 2pm on Thursday to debug and make the core code more efficient. We fixed a number of small issues regarding the core code. These included:
 
-# 1. Fixing the Swaying Motion
+### 1. Fixing the Swaying Motion
 As Sam and Naomi commented on previously, the robot was moving in a swaying motion (even on a straight line). This is because we were changing the left and right velocity by a fixed value, so in some cases it was overshooting, and in others it wasn’t turning enough. To fix this we made the change in velocity proportional to the distanceFromCentre by multiplying it by 0.5. This meant that it would only turn slightly for small bends and also turn more sharply for tighter corners, making it move in a much more smooth way.
 
-# 2. Fixing the Ending Error
+### 2. Fixing the Ending Error
 We also solved a small error when the robot can no longer see the white line in the camera view. Previously it would crash and present an error method. We put in a conditional statement so that it would only run when the totalWhitePixels doesn’t equal 0, and if it did equal 0, then it would print the line “White Line Gone” and break the loop. This way the program no longer crashes and we can also use the if/else statement when we code the challenge bit since our program will now be able to differentiate when there’s a white line to follow or just red borders of maze.
 
-# 3. Following the Path More Accurately
+### 3. Following the Path More Accurately
 We also changed the horizontal line that we get the pixel values from so that the robot now checks the row closest to it (the bottom row) rather than the center row. We found that this adjustment made the robot follow the white line more accurately. However, we came across an issue whilst coding this as the row should be at x = photoHeight, however it didn’t seem to work unless we divided it by a number for some reason - so we worked around this by dividing it by 1.001. A little bit cheeky but it does the trick!
 
-# 4. Improving Efficiency
+### 4. Improving Efficiency
 We also made the program more efficient by making a function to change the left and right velocities.  
