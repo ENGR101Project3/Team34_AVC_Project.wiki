@@ -47,9 +47,9 @@ It then checks if each of those three RGB values are all above 250, the value at
 }
 ```
 
-On Wednesday **10**/6
 ## Core Debugging
 Specific Commit | ...
+Wednesday **10**/6
 
 Ellan and Emily met at 2pm on Thursday to debug and make the core code more efficient. We fixed a number of small issues regarding the core code. These included:
 
@@ -63,4 +63,7 @@ We also solved a small error when the robot can no longer see the white line in 
 We also changed the horizontal line that we get the pixel values from so that the robot now checks the row closest to it (the bottom row) rather than the center row. We found that this adjustment made the robot follow the white line more accurately. However, we came across an issue whilst coding this as the row should be at x = photoHeight, however it didn’t seem to work unless we divided it by a number for some reason - so we worked around this by dividing it by 1.001. A little bit cheeky but it does the trick!
 
 ### 4. Improving Efficiency
-We also made the program more efficient by making a function to change the left and right velocities.  
+We also made the program more efficient by making a function to change the left and right velocities.
+
+### 5. Improving Efficiency Further
+Efficiency has been improved by creating a new variable 'vDefault' which is the set speed of the robot. This means if we want to change the speed of the robot, we can do so by simply changing one value rather than multiple. The change in L and R wheel velocities are also now scaled in accordance to the default velocity (however still mostly accurate to default velocities around 10-30 range).  
