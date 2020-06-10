@@ -49,7 +49,7 @@ It then checks if each of those three RGB values are all above 250, the value at
 
 ## Core Debugging
 Wednesday **10**/6
-Specific Commits | [91a55e7](https://github.com/ENGR101Project3/Team34_AVC_Project/commit/91a55e7882a57eac55a750738842106882c3f27c) & [6de1ea9] ()
+Specific Commits | [91a55e7](https://github.com/ENGR101Project3/Team34_AVC_Project/commit/91a55e7882a57eac55a750738842106882c3f27c) & [6de1ea9] (https://github.com/ENGR101Project3/Team34_AVC_Project/commit/6de1ea96c475228a3afb97c50abdeb79546942de)
 
 Ellan and Emily met at 2pm on Thursday to debug and make the core code more efficient. We fixed a number of small issues regarding the core code. These included:
 
