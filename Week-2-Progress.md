@@ -48,9 +48,8 @@ It then checks if each of those three RGB values are all above 250, the value at
 ```
 
 ## Core Debugging
-Specific Commits | 91a55e7 & 6de1ea9
-
 Wednesday **10**/6
+Specific Commits | [91a55e7] & [6de1ea9]
 
 Ellan and Emily met at 2pm on Thursday to debug and make the core code more efficient. We fixed a number of small issues regarding the core code. These included:
 
