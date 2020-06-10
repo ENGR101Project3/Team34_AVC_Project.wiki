@@ -48,7 +48,7 @@ It then checks if each of those three RGB values are all above 250, the value at
 ```
 
 ## Core Debugging
-Specific Commits | 91a55e7882a57eac55a750738842106882c3f27c &
+Specific Commits | 91a55e7 & 6de1ea9
 
 Wednesday **10**/6
 
