@@ -34,7 +34,7 @@ for(int curCol = 0; curCol < photoWidth; curCol++) {
    int curPixBlue = get_pixel(cameraView, photoHeight / 2, curCol, 2);
 
 ```
-It then checks if each of those three RGB values are all above 250, the value at which the pixel is white. If these conditions are met then the
+It then checks if each of those three RGB values are all above 250, the value at which the pixel is white. If these conditions are met then the pixel is stored in totalWhiteIndexes and a running totalWhitePixels is also added to measure one white pixel. This will keep running to check how many white pixels there are in each row.
 ```
    // for loop continued 
    if(curPixRed > 250 && curPixGreen > 250 && curPixBlue > 250) {
@@ -46,6 +46,14 @@ It then checks if each of those three RGB values are all above 250, the value at
    } 
 }
 ```
+Afterwards, when the for loop is finished, i.e. it has finished analysing the current frame. The totals are then calculated to produce the `distanceFromCentre` which we will use to check how off-centre the robot is based on its current frame.
+```
+int whitePositionAvg = (int) totalWhiteIndexes / totalWhitePixels;
+int distanceFromCentre = (int) (photoWidth/2) - whitePositionAvg;
+```
+Based on the `distanceFromCentre` we adjust the turning rate of the robot as needed to keep it at the centre.
+> Note: This is purely referenced on the pseudocode as well as our group discussion, To improve the documentation for our coding duo (Sam & Naomi) I may have to attend their coding sessions and take note to understand their method of approach.
+So read this with a grain of salt - Ellan.
 
 ## Core Debugging
 Wednesday **10**/6
@@ -55,6 +63,11 @@ Ellan and Emily met at 2pm on Thursday to debug and make the core code more effi
 
 ### 1. Fixing the Swaying Motion
 As Sam and Naomi commented on previously, the robot was moving in a swaying motion (even on a straight line). This is because we were changing the left and right velocity by a fixed value, so in some cases it was overshooting, and in others it wasn’t turning enough. To fix this we made the change in velocity proportional to the distanceFromCentre by multiplying it by 0.5. This meant that it would only turn slightly for small bends and also turn more sharply for tighter corners, making it move in a much more smooth way.
+
+Drunk & Swaying                 **VS**                    Law Abiding Citizen
+
+![fov1](https://cdn.discordapp.com/attachments/354906420824768523/720486052103454740/drunk.gif)
+![fov1](https://cdn.discordapp.com/attachments/354906420824768523/720487557766578216/straight.gif)
 
 ### 2. Fixing the Ending Error
 We also solved a small error when the robot can no longer see the white line in the camera view. Previously it would crash and present an error method. We put in a conditional statement so that it would only run when the totalWhitePixels doesn’t equal 0, and if it did equal 0, then it would print the line “White Line Gone” and break the loop. This way the program no longer crashes and we can also use the if/else statement when we code the challenge bit since our program will now be able to differentiate when there’s a white line to follow or just red borders of maze.
