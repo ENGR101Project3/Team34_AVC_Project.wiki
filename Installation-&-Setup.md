@@ -1,6 +1,17 @@
-If you ever want to see this robot in action you can do so on you're own computer!
-## Installation
+## Installation & Setup
+If you simply want to run the program without editing too much of the code, then download the `Launch` folder in the repository. By Clicking the green button on the right.
 
+It should contain two executables, `server3.exe` and `robot.exe`. The only file you need to edit is `config.txt` which essentially just changes which maze should be used when you run the program. To change it, change the `core.txt` to either `completion.txt` or `challenge.txt`. 
+
+Save and exit.
+
+![config.txt](https://cdn.discordapp.com/attachments/354906420824768523/723079904153042964/config.PNG)
+
+Then simply double click/run `server3.exe` » `robot.exe` in this specific order. This essentially sets up the server for the robot to connect to in your local machine. If a dialog pops up, click allow.
+
+**server3.exe** then **robot.exe**
+
+![exe.png](https://cdn.discordapp.com/attachments/354906420824768523/723081117154148352/exe.PNG)
 ## For Developers
 **Pre-Requisites**
 * Install a C++ Compiler, we recommend the latest version of MingW.
