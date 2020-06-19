@@ -65,3 +65,27 @@ if(!redDetectedFront(cameraView)){
 ```
 
 ### Follow the Left Wall
+![leftwall](https://cdn.discordapp.com/attachments/714790944871809056/723128282047971388/unknown.png)
+
+Although this was the goal, due to the nature of the camera of the robot being offset by its position, the code needed to take into account all the misconceptions that the robot encountered.
+
+Essentially its similar to detect the Red on the sides, except we are only checking the left side of the camera. Which is calculated by the `redDifference`. Based on this difference, we would turn the robot constantly to the right, of course there were problems with doing this as it sometimes overturned or did not turn enough when it detected the leftwall. So we used a loop at the time of its detection as a way to make it continuously turn. 
+```
+if (redDifference == (photoWidth/2)){int delay = 0;int delayy = 0;
+		while (delay < photoWidth-127){
+				adjustSpeed(vDefault, vDefault, true);
+					delay++;
+				}
+		while (delayy < photoWidth-138){
+				adjustSpeed(1.1, vDefault, true);
+					delayy++;
+				}
+}
+```
+But then more problems occurred when it reached the U turn point. And all the robot could do was turn right, so we made another condition that would make the robot turn left when it encountered a wall when there was no left wall for it to follow. And this was once again made into a fixed while loop turn.
+
+![uturn](https://cdn.discordapp.com/attachments/714790944871809056/723293671830716507/unknown.png)
+
+It had to get quite specific in order to work as well as with a reasonable size of error. It worked, however the downside of this code is that it probably won't work with other types of mazes, as this has been carefully laid out specifically for this specific `challenge.txt` maze. Every turn had to be accounted for and consistent each run, otherwise the robot could make one wrong turn and break.
+
+And it somehow worked. But completion was the price to pay. That is it breaks. But still works perfectly with core. 
