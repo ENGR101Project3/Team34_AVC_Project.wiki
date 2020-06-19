@@ -22,7 +22,7 @@ Open **server3.exe** then **robot.exe**
 
 **Setup:**
 
-* Download or Clone the repository - Extract to an empty Folder, the zip should contain `AVC_robot` and `AVC_server` folders.
+* Download or Clone the repository - Then Extract to an empty Folder. The zip should contain `AVC_robot` and `AVC_server` folders.
 > Note: these are the only folders you need to change and mess with.
 * If SFML is not present (it should be) - Download SFML library from the project page or here » https://www.sfml-dev.org/download/sfml/2.5.1/
 * Extract to the same folder and rename to SFML. (However, it does not have to be in the same folder).
