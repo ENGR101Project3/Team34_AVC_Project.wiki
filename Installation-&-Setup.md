@@ -45,9 +45,9 @@ robot.o: robot.cpp
 ```
 * Ensure you grab the File Path for the following flags  
 
-`INCLUDE = -I F:\Coding\C++_Projects\Project3\SFML\include`
+`INCLUDE = -I` `F:\Coding\C++_Projects\Project3\SFML\include)` **Only Change This**
 
-`LIBS = -L F:\Coding\C++_Projects\Project3\SFML\lib`
+`LIBS = -L` `F:\Coding\C++_Projects\Project3\SFML\lib` **Only Change This**
 
 * Do the same for the `makefile` that corresponds with `server3.cpp`. The `INCLUDE` and `LIBS` should remain the same, however for everywhere you see `robot`, you switch with `server3`.
 ```
