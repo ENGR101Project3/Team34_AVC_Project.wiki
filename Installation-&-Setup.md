@@ -9,7 +9,7 @@ Save and exit.
 
 Then simply double click/run `server3.exe` » `robot.exe` in this specific order. This essentially sets up the server for the robot to connect to in your local machine. If a dialog pops up, click allow.
 
-**server3.exe** then **robot.exe**
+Open **server3.exe** then **robot.exe**
 
 ![exe.png](https://cdn.discordapp.com/attachments/354906420824768523/723081117154148352/exe.PNG)
 ## For Developers
