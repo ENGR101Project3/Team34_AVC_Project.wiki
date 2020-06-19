@@ -9,7 +9,8 @@ We had a couple of ideas of how to approach the challenge section of this assign
 ### Detect Red Sides
 Our first approach was to detect if there was any red on the left and right columns and the top row. We were able to achieve this with the following code:
 
-` bool redDetectedFront(ImagePPM image) {
+```
+ bool redDetectedFront(ImagePPM image) {
  	for (int iCol = photoWidth*0.1; iCol < photoWidth*0.9; iCol++){ //80% of row (to avoid sides)
  		int curPixRed = get_pixel(image, photoHeight*0.75, iCol, 0);
  		int curPixGreen = get_pixel(image, photoHeight*0.75, iCol, 1);
@@ -32,7 +33,8 @@ Our first approach was to detect if there was any red on the left and right colu
  		}
  	}
  	return false;
- }`
+ }
+```
 (redDetectedRight(ImagePPM image) was the same as redDetectedLeft(ImagePPM image) except with column photoWidth-1)
 
 We could then use this information to decide where the robot should go which we decided would follow these conditions:
@@ -42,7 +44,8 @@ We could then use this information to decide where the robot should go which we 
 - If all sides were red (i.e. a dead end), spin
 
 We achieved this with the code:
-`if(!redDetectedFront(cameraView)){
+```
+if(!redDetectedFront(cameraView)){
 	std::cout<<"Forward"<<std::endl;
 	adjustSpeed(V_DEFAULT, V_DEFAULT); //vLeft = vRight
 } else if(!redDetectedRight(cameraView)){
@@ -58,6 +61,7 @@ We achieved this with the code:
 } else{
 	std::cout<<"NoWhiteLine Spinning";
 	adjustSpeed(V_DEFAULT, -V_DEFAULT);
-}`
+}
+```
 
 ### Follow the Left Wall
