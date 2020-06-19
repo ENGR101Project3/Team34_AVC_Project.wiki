@@ -1,7 +1,6 @@
-## Installation & Setup
-If you simply want to run the program without editing too much of the code, then download the `Launch` folder in the repository. By Clicking the green button on the right.
+If you simply want to run the program without editing too much of the code, then your primary focus is the `Launch` folder. But first, download the repository by Clicking the green button on the right.
 
-It should contain two executables, `server3.exe` and `robot.exe`. The only file you need to edit is `config.txt` which essentially just changes which maze should be used when you run the program. To change it, change the `core.txt` to either `completion.txt` or `challenge.txt`. 
+Inside the Launch Folder, it should contain two executables, `server3.exe` and `robot.exe`. The only file you need to edit is `config.txt` which essentially just changes which maze should be used when you run the program. To change it, change the `core.txt` to either `completion.txt` or `challenge.txt`. 
 
 Save and exit.
 
