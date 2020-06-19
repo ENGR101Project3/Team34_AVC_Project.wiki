@@ -43,7 +43,7 @@ We could then use this information to decide where the robot should go which we 
 - If there was red left and forward but no red right, the go right
 - If all sides were red (i.e. a dead end), spin
 
-We achieved this with the code:
+We attempted this with the code:
 ```
 if(!redDetectedFront(cameraView)){
 	std::cout<<"Forward"<<std::endl;
